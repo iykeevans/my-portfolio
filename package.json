@@ -10,13 +10,16 @@
   "dependencies": {
     "@tanstack/react-router": "^1.95.0",
     "@tanstack/react-start": "^1.95.0",
+    "motion": "^13.4.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
     "@tanstack/router-plugin": "^1.95.0",
     "@types/react": "^19.2.17",
     "@vitejs/plugin-react": "^5.2.0",
+    "tailwindcss": "^4.3.3",
     "typescript": "^5.7.2",
     "vite": "^7.3.6"
   }

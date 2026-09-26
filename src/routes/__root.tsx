@@ -5,6 +5,7 @@ import {
   Scripts,
 } from "@tanstack/react-router";
 import type { ReactNode } from "react";
+import { NotFoundPage } from "../components/not-found-page";
 import appCss from "../styles.css?url";
 
 export const Route = createRootRoute({
@@ -34,6 +35,7 @@ export const Route = createRootRoute({
     ],
   }),
   component: RootComponent,
+  notFoundComponent: NotFoundPage,
 });
 
 function RootComponent() {
@@ -46,11 +48,11 @@ function RootComponent() {
 
 function RootDocument({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className="scroll-smooth scroll-pt-[90px] bg-paper">
       <head>
         <HeadContent />
       </head>
-      <body>
+      <body className="overflow-x-clip bg-paper font-sans text-ink antialiased selection:bg-peach selection:text-ink">
         {children}
         <Scripts />
       </body>
